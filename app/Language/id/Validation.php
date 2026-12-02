@@ -1,0 +1,33 @@
+<?php
+
+// Pesan validasi Bahasa Indonesia
+return [
+    'noRuleSets'            => 'Tidak ada aturan validasi.',
+    'ruleNotFound'          => '"{0}" bukan aturan yang valid.',
+    'required'              => '{field} wajib diisi.',
+    'valid_email'           => '{field} harus berupa alamat email yang valid.',
+    'min_length'            => '{field} minimal {param} karakter.',
+    'max_length'            => '{field} maksimal {param} karakter.',
+    'matches'               => '{field} tidak sama dengan {param}.',
+    'is_unique'             => '{field} sudah digunakan.',
+    'is_not_unique'         => '{field} tidak ditemukan.',
+    'numeric'               => '{field} harus berupa angka.',
+    'integer'               => '{field} harus bilangan bulat.',
+    'is_natural'            => '{field} harus angka 0 atau lebih.',
+    'is_natural_no_zero'    => '{field} harus angka lebih dari 0.',
+    'greater_than'          => '{field} harus lebih besar dari {param}.',
+    'greater_than_equal_to' => '{field} minimal {param}.',
+    'less_than'             => '{field} harus kurang dari {param}.',
+    'less_than_equal_to'    => '{field} maksimal {param}.',
+    'in_list'               => '{field} harus salah satu dari: {param}.',
+    'valid_date'            => '{field} harus tanggal yang valid.',
+    'regex_match'           => 'Format {field} tidak valid.',
+    'alpha_dash'            => '{field} hanya boleh huruf, angka, garis bawah, dan tanda hubung.',
+    'permit_empty'          => '',
+    'uploaded'              => '{field} belum diunggah.',
+    'is_image'              => '{field} harus berupa gambar.',
+    'mime_in'               => 'Tipe file {field} tidak diizinkan.',
+    'ext_in'                => 'Ekstensi file {field} tidak diizinkan.',
+    'max_size'              => 'Ukuran {field} terlalu besar (maks {param} KB).',
+    'max_dims'              => 'Dimensi {field} terlalu besar.',
+];
